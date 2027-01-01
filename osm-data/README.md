@@ -11,7 +11,7 @@ databases are licensed under the [Database Contents License 1.0](https://opendat
 **Credit to give:** © OpenStreetMap contributors (ODbL). Terrain heights, building shapes and roofs: © swisstopo.
 Alignments and stations: Federal Office of Transport.
 
-State of the game data: 2026-12-30. The game is not linked to any railway company.
+State of the game data: 2027-01-01. The game is not linked to any railway company.
 
 ## Archives, one per line
 
@@ -46,6 +46,7 @@ Some lines are also driven the other way in the game: the same data, mirrored.
 | `landmarks.json` | landmarks and station buildings: shapes from swissBUILDINGS3D, kinds from OpenStreetMap |
 | `station_roofs.json` | roofs over the platforms: heights from swissSURFACE3D, platforms from OpenStreetMap |
 | `level_crossings.json` | level crossings |
+| `decor_signals.json` | signals of every track: those of OpenStreetMap (source osm), the game's own and those placed by rule |
 
 - **Coordinates:** metres east and north of `origin_lv95_m` in `scenery.json`, in the Swiss system LV95 (EPSG:2056); heights
   in metres above sea level (LN02). Along the line, `chainage_m`, `from_m` and `to_m` count metres from its start.
